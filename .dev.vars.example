@@ -1,0 +1,2 @@
+# Local development only. Copy to .dev.vars and replace with a generated secret.
+JWT_SECRET=replace_this_with_a_random_64_character_hex_value
